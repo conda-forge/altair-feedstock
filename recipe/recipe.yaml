@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.3.0"
+  version: "6.4.0"
 
 recipe:
   name: altair-meta
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/a/altair/altair-${{ version }}.tar.gz
-  sha256: fa632121aca6d0fcb198a3d8a9f7d937fa5b7518ec947951cfffb44e736d97c8
+  sha256: 629a90e78fcac23dcbefb154ce9c98343b1906be59d7542e77b2c84b5dfceb36
 
 build:
   number: 0
